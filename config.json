@@ -1,0 +1,12 @@
+{
+  "GamePath": "D:\\Steam\\steamapps\\common\\Pummel Party",
+  "TranslationsDir": "translations",
+  "BuildDir": "build",
+  "PackageDirName": "Pummel Party UKR",
+  "InstallGuideTemplatePath": "docs/INSTALL_GUIDE.txt",
+  "InstallGuideFileName": "ІНСТРУКЦІЯ.txt",
+  "LanguageName": "Українська",
+  "LanguageCode": "uk",
+  "SourceLanguageCode": "en",
+  "FallbackToOriginalWhenEmpty": true
+}
